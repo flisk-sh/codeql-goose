@@ -22,7 +22,7 @@ COMMAND_FNS = set()
 # ---------------------------------------------------------------------------
 
 TOOL_NAME = "codeql-goose"
-TOOL_VERSION = "0.2.1"
+TOOL_VERSION = "0.2.2"
 SARIF_SCHEMA = "https://json.schemastore.org/sarif-2.1.0.json"
 
 ALL_RULES = {
